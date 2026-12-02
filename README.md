@@ -99,7 +99,18 @@ Do not commit private keys, passwords, access tokens, or other secrets. Prefer v
 ### 7. Deployed Node.js Application
 ![Deployed Node.js application](screenshots/07-deployed-nodejs-app.png)
 
-> Add a fresh Jenkinsfile screenshot after changing `BRANCH` to `master`; the earlier screenshot showed `main`, which does not match the verified repository branch.
+### 8. Deployed-Nodejs-Application
+![Deployed Nodejs application](screenshots/08-deployed-nodejs-application.png.png)
+
+### 9. Github Webhook Configuration 
+![Github webhook configuration](screenshots/09-github-webhook-configuration.png.png)
+
+### 10.Jenkins Github Webhook Trigger
+![Jenkins github webhook Trigger](screenshots/10-jenkins-github-webhook-trigger.png.png)
+
+
+
+
 
 ## Verify Deployment
 
